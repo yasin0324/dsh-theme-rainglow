@@ -1,0 +1,47 @@
+{
+  "name": "dsh-theme-rainglow",
+  "version": "1.0.0",
+  "private": true,
+  "description": "All 325 Rainglow color themes for DeepSeek Harness: a searchable Settings picker, persisted selection, light/dark/contrast variants, and a hand-tuned Heroku Light.",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "themes.source.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "THIRD-PARTY-NOTICES.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yasin0324/my-dsh-plugins.git",
+    "directory": "dsh-theme-rainglow"
+  },
+  "homepage": "https://github.com/yasin0324/my-dsh-plugins/tree/main/dsh-theme-rainglow",
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-theme"
+      ]
+    }
+  }
+}
